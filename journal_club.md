@@ -176,6 +176,8 @@ to discuss Nature and Science papers scoped around environmental and computation
 * 1980s:
     - [<cite>Pruppacher</cite> & <cite>Klett</cite> 1980 (Nature 284)](https://doi.org/10.1038/284088b0): <cite>"_Microphysics of Clouds and Precipitation_"</cite> (book notice, next to a [notice on "Atmospheric Physics" by <cite>Iribarne</cite> & <cite>Cho</cite>](https://doi.org/10.1038/284088a0))
     <span class="__dimensions_badge_embed__" data-doi="10.1038/284088b0" data-style="small_rectangle"></span>
+    - [<cite>Whalley</cite> 1981 (Science 211)](https://doi.org/10.1126/science.211.4480.389): <cite>"_Scheiner's Halo: Evidence for Ice Ic in the Atmosphere_"</cite>
+    <span class="__dimensions_badge_embed__" data-doi="10.1126/science.211.4480.389" data-style="small_rectangle"></span>    
     - [Hall et al. 1980 (Nature 285)](https://doi.org/10.1038/285195a0): <cite>"_Rain drop sizes and rainfall rate measured by dual-polarization radar_"</cite>
     <span class="__dimensions_badge_embed__" data-doi="10.1038/285195a0" data-style="small_rectangle"></span>
     - [<cite>Bohren</cite> 1982 (Science 216)](https://doi.org/10.1126/science.216.4547.682.d): "_<cite>Nonrandom</cite> Bubbles_"
@@ -266,6 +268,8 @@ to discuss Nature and Science papers scoped around environmental and computation
     <span class="__dimensions_badge_embed__" data-doi="10.1126/science.1073869" data-style="small_rectangle"></span>
     - [Webster & <cite>Heymsfield</cite> 2003 (Science 302)](https://doi.org/10.1126/science.1089496): "_Water Isotope Ratios D/H, <sup>18</sup>O/<sup>16</sup>O, <sup>17</sup>O/<sup>16</sup>O in and out of Clouds Map Dehydration Pathways_"
     <span class="__dimensions_badge_embed__" data-doi="10.1126/science.1089496" data-style="small_rectangle"></span>
+    - [<cite>Gao</cite> et al. 2004 (Science 303)](https://doi.org/10.1126/science.1091255): <cite>"_Evidence That Nitric Acid Increases Relative Humidity in Low-Temperature Cirrus Clouds_"</cite>
+    <span class="__dimensions_badge_embed__" data-doi="10.1126/science.1091255" data-style="small_rectangle"></span>    
     - [Andreae et al. 2004 (Science 303)](https://doi.org/10.1126/science.1092779): "_Smoking Rain Clouds over the Amazon_"
     <span class="__dimensions_badge_embed__" data-doi="10.1126/science.1092779" data-style="small_rectangle"></span>
     - [Koren et al. 2004 (Science 303)](https://doi.org/10.1126/science.1089424): "_Measurement of the Effect of Amazon Smoke on Inhibition of Cloud Formation_"
@@ -276,6 +280,8 @@ to discuss Nature and Science papers scoped around environmental and computation
     <span class="__dimensions_badge_embed__" data-doi="10.1038/nature02234" data-style="small_rectangle"></span>
     - [Ackerman et al. 2004 (Nature 432)](https://doi.org/10.1038/nature03174): "_The impact of humidity above stratiform clouds on indirect aerosol climate forcing_"
     <span class="__dimensions_badge_embed__" data-doi="10.1038/nature03174" data-style="small_rectangle"></span>
+    - [Murray et al. 2004 (Nature 434)](https://doi.org/10.1038/nature03403): <cite>"_The formation of cubic ice under conditions relevant to Earth's atmosphere_"</cite>
+    <span class="__dimensions_badge_embed__" data-doi="10.1038/nature03403" data-style="small_rectangle"></span>    
     - [Sastry 2005 (Nature 438)](https://doi.org/10.1038/438746a): "_Ins and outs of ice nucleation_"
     <span class="__dimensions_badge_embed__" data-doi="10.1038/438746a" data-style="small_rectangle"></span>
     - [Dusek et al. 2006 (Science 312)](https://doi.org/10.1126/science.1125261): "_Size matters more than chemistry for cloud-nucleating ability of aerosol particles_"
