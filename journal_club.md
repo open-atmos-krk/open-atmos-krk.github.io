@@ -7,7 +7,11 @@ title: Journal Club
 We meet semi-regularly at the [AGH Faculty of Physics and Applied CS](https://fis.agh.edu.pl/en/) (building <cite>D10</cite>, room 7) 
 to discuss Nature and Science papers scoped around environmental and computational scientific research. Join us!
 
-<!-- <h3>Planned presentations:</h3> -->
+<h3>Planned presentations:</h3>
+* 2027-01-11: Kacper Mazur      
+  [Baker 1997 (Science 276)](https://doi.org/10.1126/science.276.5315.1072): "_Cloud microphysics and climate_"
+  <span class="__dimensions_badge_embed__" data-doi="10.1126/science.276.5315.1072" data-style="small_rectangle"></span>
+
 <h3>Past presentations:</h3>
 * 2026-11-23: Kamil Kania    
  [<cite>Różański</cite> et al. 1992 (Science 258)](https://doi.org/10.1126/science.258.5084.981): "_Relation Between Long-Term Trends of Oxygen-18 Isotope Composition of Precipitation and Climate_"
