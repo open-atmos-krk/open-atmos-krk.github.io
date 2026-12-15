@@ -62,6 +62,6 @@ Our objective is to create a novel tool enabling:
 
 ### Acknowledgement
 This project received support from
-<a href="https://ncn.gov.pl/en">Polish National Science Centre</a> (SONATA grant no. <a href="https://projekty.ncn.gov.pl/en/index.php?projekt_id=499886">2020/39/D/ST10/01220</a>) and the
+<a href="https://ncn.gov.pl/en">Polish National Science Centre</a> (SONATA grant no. <a href="https://projekty.ncn.gov.pl/en/index.php?projekt_id=499886">2020/39/D/ST10/01220</a>, PRELUDIUM grant no. 2026/61/N/ST10/05032) and the
 <a href="https://excellence.agh.edu.pl/">Excellence Initiative – Research University programme at the AGH University of Krakow</a> (priority research area: Water-Energy-Climate).
 
